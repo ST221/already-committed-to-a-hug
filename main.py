@@ -1,7 +1,7 @@
 """Writes one error message for an everyday human problem to entry.txt.
 
-The problem is the goodbye that does not end: both people then walk the same
-way. The code is a connection error, so it names the problem before the sentence does.
+The problem is the greeting where one person offers a hand and the other is
+already hugging. A failed handshake is what a real client would report.
 """
 
 import os
@@ -10,15 +10,16 @@ from pathlib import Path
 MAX_CHARS = 180
 MAX_WORDS = 25
 
-CODE = "ERR_CONNECTION_STILL_OPEN"
-SENTENCE = "Goodbye sent successfully, but both users are now walking in the same direction."
+CODE = "ERR_SSL_HANDSHAKE_FAILED"
+SENTENCE = "Client extended a hand, but the server had already committed to a hug."
 
 
 def message() -> str:
-    """Joins code and sentence, refusing anything the contest would not accept."""
+    """Joins code and sentence, refusing anything over the contest's limits."""
     line = f"{CODE}: {SENTENCE}"
-    if len(line) > MAX_CHARS or len(line.split()) > MAX_WORDS:
-        raise SystemExit(f"too long: {len(line)} characters, {len(line.split())} words")
+    words = len(line.split())
+    if len(line) > MAX_CHARS or words > MAX_WORDS:
+        raise SystemExit(f"too long: {len(line)} characters, {words} words")
     if SENTENCE.count(".") != 1 or not SENTENCE.endswith("."):
         raise SystemExit("the message must be one sentence")
     return line
