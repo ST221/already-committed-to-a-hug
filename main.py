@@ -1,7 +1,8 @@
 """Writes one error message for an everyday human problem to entry.txt.
 
-The problem is the greeting where one person offers a hand and the other is
-already hugging. A failed handshake is what a real client would report.
+The problem is the goodbye that does not end: both people say it, then set off
+the same way. HTTP 409 Conflict is the status a server sends when two requests
+collide, which is exactly what has happened on the pavement.
 """
 
 import os
@@ -10,8 +11,8 @@ from pathlib import Path
 MAX_CHARS = 180
 MAX_WORDS = 25
 
-CODE = "ERR_SSL_HANDSHAKE_FAILED"
-SENTENCE = "Client extended a hand, but the server had already committed to a hug."
+CODE = "Error 409 Conflict"
+SENTENCE = "Goodbye acknowledged by both parties, who are now walking in the same direction."
 
 
 def message() -> str:

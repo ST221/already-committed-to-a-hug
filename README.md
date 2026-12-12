@@ -4,9 +4,11 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/ST221/already-committed-to-a-hug/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/ST221/already-committed-to-a-hug/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
-An error message for a greeting that two people started differently:
+An error message for the goodbye that refuses to end:
 
-> ERR_SSL_HANDSHAKE_FAILED: Client extended a hand, but the server had already committed to a hug.
+> Error 409 Conflict: Goodbye acknowledged by both parties, who are now walking in the same direction.
+
+The repository kept its first name; the earlier line, about a handshake meeting a hug, is in the git history.
 
 ## Run
 
